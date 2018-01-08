@@ -35,7 +35,7 @@ Node ratings will be captured in a ratings collection.  Each document in the col
 
 Note that there will be no comments or review text for a node since this require more moderation.
 
-A user may only rate the latest version of a node.  The user may rate a node more than once, but if the user rates a node again, the previous rating will be replaced by the rating for the current node/version.
+The user will always rate the latest version of a node.  The user may rate a node more than once, but if the user rates a node again, the previous rating will be replaced by the rating for the current node/version.
 
 Using this collection, various queries can be made for node ratings including the overall rating of a node for all versions, or specific versions.  Initially only the overall rating will be shown as mentioned, but in the future, it should be possible to display more detailed rating information such as the rating of a specific node version.
 
