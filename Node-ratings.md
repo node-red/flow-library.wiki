@@ -28,7 +28,7 @@ The user will need to log in to rate a node.  Once logged in a rating widget wil
 Node ratings will be captured in a ratings collection.  Each document in the collection will store the following;
 
 * user
-* nodeId (module name)
+* module
 * version
 * time
 * rating (1-5)
