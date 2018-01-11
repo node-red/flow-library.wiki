@@ -41,5 +41,9 @@ Using this collection, various queries can be made for node ratings including th
 
 This information will be supplied with detailed node information provided to display the existing node details page.
 
+### Rating Summary on Flows Page
+
+We will add the total rating of nodes on the flows page so that they are more visible and we can sort by rating.  To do this we'll want to keep a copy of the total rating in the flows collection, and keep in mind that the node document is replaced regularly when the download statistics are updated.
+
 ### API
 API will be provided so that clients such as Node-RED or other applications can request nodes that are filtered by author, rating or some other means.  This API will be designed and finalized once the rating system is in place.
