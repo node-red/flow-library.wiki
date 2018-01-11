@@ -1,5 +1,6 @@
 ### To-Do List
 
+- do not load flow collection all at once
 - search by tag
 - full text search of readme
 - inline editing of readme/description/flow
