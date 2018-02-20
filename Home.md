@@ -9,4 +9,6 @@
 
 ### Design Notes
 - [[Node ratings]]
+- [[Simple Search API]]
+
 
