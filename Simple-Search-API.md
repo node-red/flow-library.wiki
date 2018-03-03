@@ -19,7 +19,29 @@ sort | recent&#124;rating&#124;downloads | sort in descending order by recently 
 
 ### Response
 
+Status Code | Reason | Response
+------------|--------|---------
+200 | Success | response object containing count, total, and list of things that match query (if summary or full view used)
 
-
+### Example
+```json
+{
+    "total":1348,
+    "count":1348,
+    "things":[
+        {"_id":"f40d8bfb37e975ac7c622e4eec6b0a0f","updated_at":"2018-02-06T20:31:19Z","type":"flow"},
+        {    "_id":"node-red-contrib-firebase",
+            "name":"node-red-contrib-firebase",
+            "dist-tags":{"latest":"1.1.1"},
+            "type":"node",
+            "updated_at":"2018-02-06T18:31:30.930Z",
+            "rating":{"score":4,"count":1},
+            "downloads":{"day":23,"week":234,"month":850}},
+            ...
+         },
+         ...
+    ]
+}
+```
 
 
